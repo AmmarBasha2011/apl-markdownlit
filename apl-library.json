@@ -3,7 +3,7 @@
  "package": "markdownlit",
  "version": "1.0.0",
  "title": "مكتبة markdownlit للغة APL",
- "description": "مكتبة markdownlit للغة APL. كلمات عربية للغة APL تلف حزمة markdownlit.",
+ "description": "قدرات Markdown إضافية لتطبيقات Streamlit بأسماء عربية: الامتداد وأنماطه.",
  "entry": "markdownlit_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
